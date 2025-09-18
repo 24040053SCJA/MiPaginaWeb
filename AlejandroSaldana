@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Página Personal</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #fdfdfd;
+        }
+
+        /* ENCABEZADO */
+        header {
+            display: flex;
+            justify-content: flex-end;
+            align-items: center;
+            padding: 15px;
+            border-bottom: 1px solid #ccc;
+        }
+
+        .nombre-logo {
+            text-align: right;
+        }
+
+        .nombre-logo h1 {
+            margin: 0;
+            font-size: 22px;
+        }
+
+        .nombre-logo p {
+            margin: 0;
+            font-size: 14px;
+            font-style: italic;
+            color: #555;
+        }
+
+        .nombre-logo img {
+            width: 25px;
+            vertical-align: middle;
+            margin-left: 5px;
+        }
+
+        /* TITULOS Y TEXTO */
+        h2 {
+            text-align: center;
+            margin-top: 40px;
+        }
+
+        p {
+            text-align: center;
+            max-width: 700px;
+            margin: 10px auto;
+        }
+
+        /* SECCIÓN DE IMÁGENES */
+        .contenedor-imagenes {
+            display: flex;
+            justify-content: center;
+            gap: 50px;
+            margin: 40px 0;
+        }
+
+        .contenedor-imagenes img {
+            width: 130px;
+            height: auto;
+            transition: transform 0.3s ease-in-out;
+        }
+
+        .contenedor-imagenes img:hover {
+            transform: scale(1.15); /* efecto animado */
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="nombre-logo">
+            <h1>Jair Alejandro Saldaña Cepeda <img src="https://cdn-icons-png.flaticon.com/512/747/747376.png" alt="logo"></h1>
+            <p>"No necesito suerte, trabajo para crear mis propias oportunidades."</p>
+        </div>
+    </header>
+
+    <h2>Sobre mí</h2>
+    <p>Me gusta viajar, conocer nuevos lugares y pasar tiempo en familia. 
+    Me gusta mucho pasar tiempo con mis amigos y divertirme de vez en cuando.</p>
+
+    <h2>Lo que Amo hacer</h2>
+    <div class="contenedor-imagenes">
+        <img src="https://cdn-icons-png.flaticon.com/512/201/201623.png" alt="Viajar">
+        <img src="https://cdn-icons-png.flaticon.com/512/2922/2922510.png" alt="Familia">
+        <img src="https://cdn-icons-png.flaticon.com/512/1458/1458524.png" alt="Amigos">
+    </div>
+
+</body>
+</html>
